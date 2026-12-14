@@ -1,0 +1,23 @@
+{
+  "name": "Reader Tracker",
+  "short_name": "Reader",
+  "description": "Personal reading tracker: books, pages read, notes and favourite quotes.",
+  "lang": "en",
+  "id": "/DevProgMobAppFinalProject/",
+  "start_url": "/DevProgMobAppFinalProject/",
+  "scope": "/DevProgMobAppFinalProject/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#4f46e5",
+  "background_color": "#ffffff",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

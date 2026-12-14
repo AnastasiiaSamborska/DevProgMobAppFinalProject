@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) navigator.serviceWorker.register('/DevProgMobAppFinalProject/dev-sw.js?dev-sw', { scope: '/DevProgMobAppFinalProject/', type: 'module' })
